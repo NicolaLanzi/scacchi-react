@@ -52,7 +52,7 @@ La versione pubblicata è disponibile su GitHub Pages:
   - regola delle 50 mosse;
   - materiale insufficiente (re contro re, re e alfiere/cavallo contro re, alfieri dello stesso colore).
 - Notazione algebrica **SAN** con disambiguazione corretta dei pezzi.
-- Import/export tramite **FEN** e generazione del **PGN** della partita.
+- Posizioni rappresentate tramite **FEN** e generazione del **PGN** della partita.
 - Generazione delle mosse validata con **perft** fino alla profondità 4 dalla posizione iniziale e alla profondità 3 da posizioni di riferimento (Kiwipete e altre).
 
 ### Interfaccia
